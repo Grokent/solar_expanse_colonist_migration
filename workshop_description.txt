@@ -1,0 +1,12 @@
+The problem
+Cyclical missions can carry crew compartments, but the mission planner has no way to stop after a number of colonists. The resource-count end condition ignores passengers, and using it can also drop the ship's modules.
+
+What this fixes
+Adds a Colonists row to the Resource Count end condition. Set the total you want; the mod counts passengers on the outbound leg, stops the mission at the target, keeps crew modules, and logs each leg's crew load. The Colonists row has a human icon and no resource dropdown.
+
+Requires BepInEx 5 (Windows x64).
+
+Linux / Steam Deck: install the Windows x64 BepInEx 5 build and add the launch option:
+WINEDLLOVERRIDES="winhttp=n,b" %command%
+
+Version 1.0.0
