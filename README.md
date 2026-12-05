@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="SolarExpanse.ColonistMigration.png" alt="Colonist Migration — retro-futurist poster" width="512">
+</p>
+
 # Colonist Migration
 
 A BepInEx 5 / Harmony mod for **Solar Expanse** that automates transporting
