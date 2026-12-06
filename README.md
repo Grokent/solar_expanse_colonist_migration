@@ -332,3 +332,16 @@ paste-ready text is in [`workshop_description.txt`](workshop_description.txt).
   types with a launch vehicle smaller than the total planned cargo.
 - Built against Solar Expanse 0.26.12.2.15 (Unity 2022.3.22f1) and BepInEx
   5.4.23.6.
+
+## License and credits
+
+The plugin's own code is MIT licensed (see `LICENSE`). BepInEx and Harmony are
+compile-time references and are not redistributed in this repository; see
+`THIRD_PARTY_NOTICES.md`.
+
+Solar Expanse and all related content are © SpaceOps. This is an unofficial,
+fan-made, AI-generated mod with no affiliation with or endorsement from
+SpaceOps. All rights to the game and its assets remain with them.
+
+Repository: <https://github.com/Grokent/solar_expanse_colonist_migration>
+
